@@ -1,0 +1,69 @@
+{
+  "name": "ieee-healthcom-quest-2025",
+  "version": "1.0.0",
+  "description": "Interactive gamified conference exploration app for IEEE HealthCom 2025",
+  "keywords": [
+    "ieee",
+    "healthcom",
+    "conference",
+    "gamification",
+    "react",
+    "educational",
+    "interactive"
+  ],
+  "author": "IEEE HealthCom 2025",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/iyengar75/gamIEEEs.git"
+  },
+  "main": "healthcom-quest.jsx",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "react-scripts start",
+    "build:react": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject",
+    "deploy": "gh-pages -d build",
+    "predeploy": "npm run build"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "lucide-react": "^0.294.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.43",
+    "@types/react-dom": "^18.2.17",
+    "@vitejs/plugin-react": "^4.2.1",
+    "autoprefixer": "^10.4.16",
+    "postcss": "^8.4.32",
+    "tailwindcss": "^3.4.0",
+    "vite": "^5.0.8",
+    "gh-pages": "^6.1.0",
+    "react-scripts": "5.0.1"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  }
+}
